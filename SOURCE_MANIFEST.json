@@ -10,7 +10,7 @@
   "principal_class": null,
   "principal_ref": null,
   "stages": [],
-  "source_sha256": "48a171b4d1e0e7e6b25b07c2c0f8ad9af6c4a01977b6373044f7a87186c35c5b",
+  "source_sha256": "cfb9e4dc4be2c3c497bb4c8bcc25978eba877285ec32b6b606c8d05d62d4b7dd",
   "owned_files": [
     "src/modules/audit/module.yaml",
     "src/modules/audit/audit_action.c",

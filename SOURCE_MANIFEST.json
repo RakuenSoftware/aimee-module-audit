@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "module": "audit",
+  "classification": "required",
+  "execution": "core",
+  "placements": [
+    "server",
+    "kb"
+  ],
+  "principal_class": null,
+  "principal_ref": null,
+  "stages": [],
+  "source_sha256": "9b96023e752b01abcd1342fa204150501d7e4486051b2938bc036e8b3668f4e4",
+  "owned_files": [
+    "src/modules/audit/module.yaml",
+    "src/modules/audit/audit_action.c",
+    "src/modules/audit/obs_bus.c",
+    "src/modules/audit/audit_ledger.c",
+    "src/modules/audit/audit_replay.c",
+    "src/modules/audit/audit_worm.c",
+    "src/modules/audit/audit_worm_chain.c",
+    "src/modules/audit/include/aimee/audit/audit_action.h",
+    "src/modules/audit/include/aimee/audit/obs_bus.h",
+    "src/modules/audit/include/aimee/audit/audit_ledger.h",
+    "src/modules/audit/include/aimee/audit/audit_replay.h",
+    "src/modules/audit/include/aimee/audit/audit_worm.h",
+    "src/modules/audit/include/aimee/audit/audit_worm_chain.h",
+    "src/tests/test_audit_action.c",
+    "src/tests/test_audit_ledger.c",
+    "src/tests/test_audit_worm.c",
+    "src/tests/test_audit_worm_chain.c",
+    "docs/modules/audit.md"
+  ]
+}
